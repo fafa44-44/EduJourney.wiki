@@ -1,10 +1,6 @@
 # Bienvenue sur le wiki du projet de PTS3
 
-Sur ce wiki vous retrouverez plusieurs explications sur la structure du projet et comment l'utiliser pour vos projets.
-## Sommaire :
-
-    Création d'un nouveau thème
-    Librairies
+Sur ce wiki, vous retrouverez les participants du projet et leur rôle.
 
 ## Crédits :
 
